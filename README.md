@@ -1,13 +1,21 @@
 # Gary Zhu · pasariga
 
-**Computer Science Student | Machine Learning | Software Development**
+[简体中文](README.zh-CN.md)
 
-I build productivity tools and work on reproducible machine learning for Chinese text.  
-计算机科学与技术本科生，关注中文自然语言处理、可复现机器学习和日常效率工具。
+Computer science student building productivity tools and reproducible Chinese NLP workflows.
 
-| Project | What it does | Explore |
+| Project | What it does | Get it |
 | --- | --- | --- |
-| [Dayline](https://github.com/pasariga/Dayline) | A HarmonyOS app that turns deadlines and remaining work into daily plans, with a focus timer. **HarmonyOS · ArkTS** | [产品介绍与截图](https://github.com/pasariga/Dayline/blob/main/README.zh-CN.md) |
-| [Snapline](https://github.com/pasariga/snapline) | A personal Windows adaptation of the open-source screenshot shelf, with capture, drag-and-drop, annotation and local OCR. **C# · .NET · WPF** | [Download for Windows](https://github.com/pasariga/snapline/releases/latest) |
-| [OpenEssayScore](https://github.com/pasariga/OpenEssayScore) | CPU-based Chinese essay scoring research, with a reproducible synthetic example. **Python · scikit-learn · TF-IDF · Ridge** | [Run the synthetic example](https://github.com/pasariga/OpenEssayScore/blob/main/docs/synthetic-quickstart.md) |
-| [AWS Lightsail VPS Guide](https://github.com/pasariga/aws-lightsail-vps-guide) | A practical guide to setting up and maintaining a Linux server on Lightsail. **AWS Lightsail · Linux · OpenSSH · systemd** | [Read the guide](https://github.com/pasariga/aws-lightsail-vps-guide/blob/main/README.zh-CN.md) |
+| [Dayline](https://github.com/pasariga/Dayline) | A HarmonyOS planning app. Break deadlines into tasks, check daily capacity, and track focus time. **ArkTS · HarmonyOS** | [Product overview and screenshots](https://github.com/pasariga/Dayline#readme) |
+| [Snapline for Windows](https://github.com/pasariga/snapline) | A screenshot clothesline with drag-and-drop, clipboard capture, annotation, and local OCR. My Windows edition improves reveal and auto-hide behavior. **C# · .NET · WPF** | [Windows installer](https://github.com/pasariga/snapline/releases/download/v1.6.2-windows.2/Snapline-1.6.2-windows.2-win-x64-Setup.exe) · [Portable](https://github.com/pasariga/snapline/releases/download/v1.6.2-windows.2/Snapline-1.6.2-windows.2-win-x64-Portable.exe) |
+| [Token Monitor](https://github.com/pasariga/token-monitor) | A local Windows widget for Codex, Antigravity, Claude Code, and Gemini CLI. Filter usage by client, model, and period. **Rust · Win32 · SQLite** | [Windows installer](https://github.com/pasariga/token-monitor/releases/download/v1.2.0/TokenMonitor-1.2.0-win-x64-Setup.exe) · [Portable ZIP](https://github.com/pasariga/token-monitor/releases/download/v1.2.0/TokenMonitor-1.2.0-win-x64-Portable.zip) |
+| [OpenEssayScore](https://github.com/pasariga/OpenEssayScore) | A reproducible CPU-based Chinese essay scoring toolkit with a native 0–10 scale and a synthetic quickstart. **Python · scikit-learn · TF-IDF · Ridge** | [Synthetic quickstart](https://github.com/pasariga/OpenEssayScore/blob/main/docs/synthetic-quickstart.md) · [Source release](https://github.com/pasariga/OpenEssayScore/releases/tag/v0.1.0-source) |
+| [AWS Lightsail VPS Guide](https://github.com/pasariga/aws-lightsail-vps-guide) | A field guide to provisioning a Linux instance, verifying SSH access, and operating services with systemd. **AWS Lightsail · Linux · OpenSSH** | [Read the guide](https://github.com/pasariga/aws-lightsail-vps-guide#readme) |
+
+### In use
+
+<a href="https://github.com/pasariga/Dayline#readme"><img width="350" src="https://raw.githubusercontent.com/pasariga/Dayline/main/assets/tablet-dashboard.jpg" alt="Dayline running in its HarmonyOS tablet layout"></a>
+<a href="https://github.com/pasariga/snapline#readme"><img width="350" src="https://raw.githubusercontent.com/pasariga/snapline/main/docs/windows-shelf.jpg" alt="Snapline Windows screenshot shelf in use"></a>
+<a href="https://github.com/pasariga/token-monitor#readme"><img width="350" src="https://raw.githubusercontent.com/pasariga/token-monitor/main/docs/widget.png" alt="Token Monitor running on Windows with synthetic usage records"></a>
+
+Snapline is based on Mohammed Abu Jubara and contributors’ [Snapline](https://github.com/mohabujubara/snapline), derived from Alejandro Buján Pampín’s [Tendedero](https://github.com/alejandrobujan/tendedero). Token Monitor builds on [TokenUsageInsights](https://github.com/doggy8088/TokenUsageInsights) for parts of its Codex and Antigravity parsers. Each repository contains its credits and licensing details. Dayline’s repository contains public product materials.
