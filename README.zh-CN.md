@@ -17,6 +17,7 @@
 | 项目 | 简介 | 入口 |
 | --- | --- | --- |
 | [OpenEssayScore](https://github.com/pasariga/OpenEssayScore) | CPU 中文作文评分研究工具，原生 0–10 分，附可复现的合成数据示例。**Python · scikit-learn · TF-IDF · Ridge** | [运行示例](https://github.com/pasariga/OpenEssayScore/blob/main/docs/synthetic-quickstart.md) · [源码版本](https://github.com/pasariga/OpenEssayScore/releases/tag/v0.1.0-source) |
+| [Power Grid Security](https://github.com/pasariga/power-grid-security/blob/main/README.zh-CN.md) | 电力通信安全与报文过滤平台。Vue 与 FastAPI 可视化管理界面，可重放 10 万条合成报文、查看异常告警，并比较三种自主实现的白名单算法在 14 组场景下的表现。附自动化测试和可复现基准。 | [下载 v1.0.0](https://github.com/pasariga/power-grid-security/releases/download/v1.0.0/power-grid-security-v1.0.0.zip) · [技术文档](https://github.com/pasariga/power-grid-security/blob/v1.0.0/docs/benchmarking.md) |
 
 ## 指南与练习
 
@@ -30,5 +31,6 @@
 <a href="https://github.com/pasariga/Dayline/blob/main/README.zh-CN.md"><img width="350" src="https://raw.githubusercontent.com/pasariga/Dayline/main/assets/tablet-dashboard.jpg" alt="Dayline 鸿蒙平板界面"></a>
 <a href="https://github.com/pasariga/snapline#readme"><img width="350" src="https://raw.githubusercontent.com/pasariga/snapline/main/docs/windows-shelf.jpg" alt="Snapline Windows 晾衣架"></a>
 <a href="https://github.com/pasariga/token-monitor#readme"><img width="350" src="https://raw.githubusercontent.com/pasariga/token-monitor/main/docs/widget.png" alt="Token Monitor Windows 实际界面，使用合成数据"></a>
+<a href="https://github.com/pasariga/power-grid-security/blob/main/README.zh-CN.md"><img width="350" src="https://raw.githubusercontent.com/pasariga/power-grid-security/v1.0.0/docs/images/01-overview.png" alt="合成报文回放后的电力通信安全态势总览"></a>
 
 Snapline Windows 版继承 Mohammed Abu Jubara 及贡献者的 [Snapline](https://github.com/mohabujubara/snapline) 和 Alejandro Buján Pampín 的 [Tendedero](https://github.com/alejandrobujan/tendedero)。Token Monitor 的部分 Codex 与 Antigravity 解析逻辑源自 [TokenUsageInsights](https://github.com/doggy8088/TokenUsageInsights)。各仓库保留对应的署名和许可。Dayline 仓库用于展示公开产品资料。

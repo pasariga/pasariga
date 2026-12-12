@@ -17,6 +17,7 @@ Computer science student building productivity tools and reproducible Chinese NL
 | Project | What it does | Get it |
 | --- | --- | --- |
 | [OpenEssayScore](https://github.com/pasariga/OpenEssayScore) | A reproducible CPU-based Chinese essay scoring toolkit with a native 0–10 scale and a synthetic quickstart. **Python · scikit-learn · TF-IDF · Ridge** | [Synthetic quickstart](https://github.com/pasariga/OpenEssayScore/blob/main/docs/synthetic-quickstart.md) · [Source release](https://github.com/pasariga/OpenEssayScore/releases/tag/v0.1.0-source) |
+| [Power Grid Security](https://github.com/pasariga/power-grid-security) | A Vue and FastAPI dashboard for synthetic power grid traffic. Replay 100,000 records, compare three independently implemented whitelist matchers across 14 scenarios, and inspect burst alerts. Includes automated tests and reproducible benchmarks. | [Download v1.0.0](https://github.com/pasariga/power-grid-security/releases/download/v1.0.0/power-grid-security-v1.0.0.zip) · [Technical docs](https://github.com/pasariga/power-grid-security/blob/v1.0.0/docs/benchmarking.md) |
 
 ## Guides and practice
 
@@ -30,5 +31,6 @@ Computer science student building productivity tools and reproducible Chinese NL
 <a href="https://github.com/pasariga/Dayline#readme"><img width="350" src="https://raw.githubusercontent.com/pasariga/Dayline/main/assets/tablet-dashboard.jpg" alt="Dayline running in its HarmonyOS tablet layout"></a>
 <a href="https://github.com/pasariga/snapline#readme"><img width="350" src="https://raw.githubusercontent.com/pasariga/snapline/main/docs/windows-shelf.jpg" alt="Snapline Windows screenshot shelf in use"></a>
 <a href="https://github.com/pasariga/token-monitor#readme"><img width="350" src="https://raw.githubusercontent.com/pasariga/token-monitor/main/docs/widget.png" alt="Token Monitor running on Windows with synthetic usage records"></a>
+<a href="https://github.com/pasariga/power-grid-security#readme"><img width="350" src="https://raw.githubusercontent.com/pasariga/power-grid-security/v1.0.0/docs/images/01-overview.png" alt="Power Grid Security dashboard after replaying synthetic traffic"></a>
 
 Snapline is based on Mohammed Abu Jubara and contributors’ [Snapline](https://github.com/mohabujubara/snapline), derived from Alejandro Buján Pampín’s [Tendedero](https://github.com/alejandrobujan/tendedero). Token Monitor builds on [TokenUsageInsights](https://github.com/doggy8088/TokenUsageInsights) for parts of its Codex and Antigravity parsers. Each repository contains its credits and licensing details. Dayline’s repository contains public product materials.
