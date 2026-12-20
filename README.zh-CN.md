@@ -9,14 +9,14 @@
 | 项目 | 简介 | 入口 |
 | --- | --- | --- |
 | [Token Monitor](https://github.com/pasariga/token-monitor) | 本地统计 Codex、Antigravity、Claude Code 和 Gemini CLI 的 Token 用量，按客户端、模型与时间筛选。**Rust · Win32 · SQLite** | [安装包](https://github.com/pasariga/token-monitor/releases/download/v1.2.0/TokenMonitor-1.2.0-win-x64-Setup.exe) · [便携版](https://github.com/pasariga/token-monitor/releases/download/v1.2.0/TokenMonitor-1.2.0-win-x64-Portable.zip) |
-| [Snapline Windows 版](https://github.com/pasariga/snapline) | 把截图挂在桌面顶部的晾衣架上，支持拖拽、剪贴板捕获、标注和本地 OCR。Windows 版改进了呼出与自动收起。**C# · .NET · WPF** | [安装包](https://github.com/pasariga/snapline/releases/download/v1.6.2-windows.2/Snapline-1.6.2-windows.2-win-x64-Setup.exe) · [便携版](https://github.com/pasariga/snapline/releases/download/v1.6.2-windows.2/Snapline-1.6.2-windows.2-win-x64-Portable.exe) |
+| [Snapline](https://github.com/pasariga/snapline) | 截图整理工具。Windows 稳定版支持标注和复制识别文字；排序、图注和 Word 报告请用预览版。| [Windows 稳定版](https://github.com/pasariga/snapline/releases/tag/v1.6.2-windows.2) · [Windows 预览](https://github.com/pasariga/snapline/releases/tag/v1.7.0-windows.preview.1) · [macOS 预览](https://github.com/pasariga/snapline/releases/tag/v1.7.0-macos.preview.1) · [Debian 预览](https://github.com/pasariga/snapline/releases/tag/v1.7.0-linux.preview.2) |
 | [Dayline](https://github.com/pasariga/Dayline) | 鸿蒙计划与专注应用。把截止日期拆成任务，按每天的可用时间预览排期，记录专注时间。**ArkTS · HarmonyOS** | [产品介绍与截图](https://github.com/pasariga/Dayline/blob/main/README.zh-CN.md) |
 
 ## 研究项目
 
 | 项目 | 简介 | 入口 |
 | --- | --- | --- |
-| [OpenEssayScore](https://github.com/pasariga/OpenEssayScore) | CPU 中文作文评分研究工具，原生 0–10 分，附可复现的合成数据示例。**Python · scikit-learn · TF-IDF · Ridge** | [运行示例](https://github.com/pasariga/OpenEssayScore/blob/main/docs/synthetic-quickstart.md) · [源码版本](https://github.com/pasariga/OpenEssayScore/releases/tag/v0.1.0-source) |
+| [OpenEssayScore](https://github.com/pasariga/OpenEssayScore) | CPU 中文作文评分研究工具，原生 0–10 分，附可复现的合成数据示例。**Python · scikit-learn · TF-IDF · Ridge** | [运行示例](https://github.com/pasariga/OpenEssayScore/blob/main/docs/synthetic-quickstart.md) · [0.1.2 安装包（wheel）与源码包](https://github.com/pasariga/OpenEssayScore/releases/tag/v0.1.2) |
 | [Power Grid Security](https://github.com/pasariga/power-grid-security/blob/main/README.zh-CN.md) | 电力通信安全与报文过滤平台。Vue 与 FastAPI 可视化管理界面，可重放 10 万条合成报文、查看异常告警，并比较三种自主实现的白名单算法在 14 组场景下的表现。附自动化测试和可复现基准。 | [下载 v1.0.0](https://github.com/pasariga/power-grid-security/releases/download/v1.0.0/power-grid-security-v1.0.0.zip) · [技术文档](https://github.com/pasariga/power-grid-security/blob/v1.0.0/docs/benchmarking.md) |
 
 ## 指南与练习
