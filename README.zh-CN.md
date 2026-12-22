@@ -16,6 +16,7 @@
 
 | 项目 | 简介 | 入口 |
 | --- | --- | --- |
+| [ONNX TilePlan](https://github.com/pasariga/onnx-tileplan) | 面向推理工具开发者的实验性坐标规划组件，为有限类型的本地图像 ONNX 模型推导输入、裁剪和目标区域；不是推理运行时。**Python · ONNX · MIT** | [使用说明](https://github.com/pasariga/onnx-tileplan#readme) · [0.1.0a2 预发布](https://github.com/pasariga/onnx-tileplan/releases/tag/v0.1.0a2) |
 | [OpenEssayScore](https://github.com/pasariga/OpenEssayScore) | CPU 中文作文评分研究工具，原生 0–10 分，附可复现的合成数据示例。**Python · scikit-learn · TF-IDF · Ridge** | [运行示例](https://github.com/pasariga/OpenEssayScore/blob/main/docs/synthetic-quickstart.md) · [0.1.2 安装包（wheel）与源码包](https://github.com/pasariga/OpenEssayScore/releases/tag/v0.1.2) |
 | [Power Grid Security](https://github.com/pasariga/power-grid-security/blob/main/README.zh-CN.md) | 电力通信安全与报文过滤平台。Vue 与 FastAPI 可视化管理界面，可重放 10 万条合成报文、查看异常告警，并比较三种自主实现的白名单算法在 14 组场景下的表现。附自动化测试和可复现基准。 | [下载 v1.0.0](https://github.com/pasariga/power-grid-security/releases/download/v1.0.0/power-grid-security-v1.0.0.zip) · [技术文档](https://github.com/pasariga/power-grid-security/blob/v1.0.0/docs/benchmarking.md) |
 

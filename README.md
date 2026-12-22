@@ -16,6 +16,7 @@ Computer science student building productivity tools and reproducible Chinese NL
 
 | Project | What it does | Get it |
 | --- | --- | --- |
+| [ONNX TilePlan](https://github.com/pasariga/onnx-tileplan) | Experimental coordinate planner for a narrow family of local image ONNX graphs: derives input, crop and destination rectangles; not an inference runtime. **Python · ONNX · MIT** | [Quickstart](https://github.com/pasariga/onnx-tileplan#readme) · [0.1.0a2 prerelease](https://github.com/pasariga/onnx-tileplan/releases/tag/v0.1.0a2) |
 | [OpenEssayScore](https://github.com/pasariga/OpenEssayScore) | A reproducible CPU-based Chinese essay scoring toolkit with a native 0–10 scale and a synthetic quickstart. **Python · scikit-learn · TF-IDF · Ridge** | [Synthetic quickstart](https://github.com/pasariga/OpenEssayScore/blob/main/docs/synthetic-quickstart.md) · [0.1.2 wheel and source archive](https://github.com/pasariga/OpenEssayScore/releases/tag/v0.1.2) |
 | [Power Grid Security](https://github.com/pasariga/power-grid-security) | A Vue and FastAPI dashboard for synthetic power grid traffic. Replay 100,000 records, compare three independently implemented whitelist matchers across 14 scenarios, and inspect burst alerts. Includes automated tests and reproducible benchmarks. | [Download v1.0.0](https://github.com/pasariga/power-grid-security/releases/download/v1.0.0/power-grid-security-v1.0.0.zip) · [Technical docs](https://github.com/pasariga/power-grid-security/blob/v1.0.0/docs/benchmarking.md) |
 
